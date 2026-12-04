@@ -1,6 +1,6 @@
 ```shell
-$ pyang ietf-yp-notification@2026-07-30.yang -f tree -p dependencies --tree-line-length=69 --tree-print-structures
-$ pyang ietf-yp-observation@2026-09-25.yang -f tree -p dependencies --tree-line-length=69 --tree-print-structures
+$ pyang ietf-yp-notification@2026-12-04.yang -f tree -p dependencies --tree-line-length=69 --tree-print-structures
+$ pyang ietf-yp-observation@2026-12-04.yang -f tree -p dependencies --tree-line-length=69 --tree-print-structures
 ```
 
 ```shell
@@ -10,7 +10,7 @@ $ pyang example-foo-extension.yang -f tree  --yang-line-length=69 --keep-comment
 
 Format for Datatracker
 ```shell
-$ pyang ietf-yp-notification@2026-07-30.yang -f yang --yang-line-length=69 -p dependencies
-$ pyang ietf-yp-observation@2026-09-25.yang -f yang --yang-line-length=69 -p dependencies
+$ pyang ietf-yp-notification@2026-12-04.yang -f yang --yang-line-length=69 -p dependencies
+$ pyang ietf-yp-observation@2026-12-04.yang -f yang --yang-line-length=69 -p dependencies
 $ pyang example-foo-extension.yang -f yang --yang-line-length=69 -p dependencies
 ```
