@@ -565,7 +565,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
    Notification encoded using YANG-SIDs replaces the name of the keys of
    the CBOR encoded message with a 63-bit unsigned integer.  In this
    case, the keys of the encoded data use the SID value as defined in
-   Section 3.1 of [RFC9254].  A SID allocation process is needed
+   Section 3.2 of [RFC9254].  A SID allocation process is needed
    beforehand as defined in [RFC9595].
 
    In the Notification, two mandatory child nodes within the 'ietf-yp-

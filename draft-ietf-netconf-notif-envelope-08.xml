@@ -527,7 +527,7 @@
             <t>Notification encoded using YANG-SIDs replaces the name
             of the keys of the CBOR encoded message with a 63-bit
             unsigned integer. In this case, the keys of the encoded data
-            use the SID value as defined in <xref section="3.1"
+            use the SID value as defined in <xref section="3.2"
             sectionFormat="of" target="RFC9254"/>. A SID allocation
             process is needed beforehand as defined in <xref
             target="RFC9595"/>.</t>
