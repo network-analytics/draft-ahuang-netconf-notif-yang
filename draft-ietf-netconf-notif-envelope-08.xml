@@ -71,7 +71,7 @@
       </address>
     </author>
 
-    <date day="04" month="December" year="2026"/>
+    <date day="06" month="December" year="2026"/>
 
     <abstract>
       <t>This document defines a new extensible Notification structure,
@@ -1350,7 +1350,10 @@ module: ietf-yp-notification
           augments the module "ietf-notification-capabilities" <xref
           target="RFC9196"/> and uses 'ietf-yang-types' module <xref
           target="RFC9911"/> and 'ietf-yang-structure-ext' module
-          <xref target="RFC8791"/>.</t>
+          <xref target="RFC8791"/>. It also imports the
+          "ietf-yang-semver" module of <xref
+          target="I-D.ietf-netmod-yang-semver"/>, to carry the version
+          of each module revision.</t>
 
         <sourcecode type="yang" markers="true"
         name="ietf-yp-notification@2026-12-04.yang"><![CDATA[
@@ -1631,7 +1634,10 @@ module: ietf-yp-observation
         title="YANG 'ietf-yp-observation' Module">
           <t>The YANG module augments the module 'ietf-yang-push'
           <xref target="RFC8641"/> and the module
-          'ietf-notification-capabilities' <xref target="RFC9196"/>.</t>
+          'ietf-notification-capabilities' <xref target="RFC9196"/>.It
+					also imports the "ietf-yang-semver" module of <xref
+          target="I-D.ietf-netmod-yang-semver"/>, to carry the version
+          of each module revision.</t>
 
           <sourcecode type="yang" markers="true"
           name="ietf-yp-observation@2026-12-04.yang"><![CDATA[
@@ -1832,6 +1838,18 @@ module ietf-yp-observation {
 				for Configured Subscriptions</xref> in their IOS XR platform.
 				</t>
       </section>
+			
+       <section anchor="Arrcus" title="ArcOS">
+        <t>Arrcus implemented Notification Envelope encoded in JSON and
+        CBOR with Names in keys	as described in <xref
+				target="struct-notif"/>, <xref target="extensions-notif"/> and
+				in push-update and push-change-update Notifications the
+				timestamp and point-in-time extension as described in <xref
+				target="extensions-yang-push"/> for a YANG-Push Publisher on
+				<xref target="I-D.ietf-netconf-udp-notif">UDP-based Transport
+				for Configured Subscriptions</xref> in their ArcOS platform.
+				</t>
+      </section>
     </section>
 
     <section anchor="Security" title="Security Considerations">
@@ -1992,6 +2010,7 @@ reference: RFC XXXX]]></artwork>
       <xi:include href="https://xml.resource.org/public/rfc/bibxml/reference.RFC.8341.xml"/>
       <xi:include href="https://xml.resource.org/public/rfc/bibxml/reference.RFC.9911.xml"/>
       <xi:include href="https://datatracker.ietf.org/doc/bibxml3/draft-ietf-netconf-distributed-notif.xml"/>
+      <xi:include href="https://datatracker.ietf.org/doc/bibxml3/draft-ietf-netmod-yang-semver.xml"/>
 
       <reference anchor="W3C.REC-xml-20001006"
                  derivedAnchor="W3C.REC-xml-20001006" quoteTitle="true"
@@ -2033,8 +2052,8 @@ reference: RFC XXXX]]></artwork>
       <xi:include href='https://xml.resource.org/public/rfc/bibxml/reference.RFC.8259.xml'/>
       <xi:include href="https://xml.resource.org/public/rfc/bibxml/reference.RFC.8340.xml"/>
       <xi:include href="https://xml.resource.org/public/rfc/bibxml/reference.RFC.9232.xml"/>
+      <xi:include href="https://xml.resource.org/public/rfc/bibxml/reference.RFC.9907.xml"/>
       <xi:include href="https://datatracker.ietf.org/doc/bibxml3/draft-ietf-netconf-udp-notif.xml"/>
-      <xi:include href="https://bib.ietf.org/public/rfc/bibxml/reference.RFC.9907.xml"/>
     </references>
 
     <section title=".sid file" anchor="sid_appendix">

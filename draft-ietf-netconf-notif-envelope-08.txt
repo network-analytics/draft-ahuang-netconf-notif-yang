@@ -5,12 +5,12 @@
 Network Working Group                                      A. Huang-Feng
 Internet-Draft                                          Deutsche Telekom
 Intended status: Standards Track                             P. Francois
-Expires: 7 June 2027                                           INSA-Lyon
+Expires: 9 June 2027                                           INSA-Lyon
                                                                  T. Graf
                                                                 Swisscom
                                                                B. Claise
                                                  Everything OPS & Arrcus
-                                                         4 December 2026
+                                                         6 December 2026
 
 
            Extensible YANG Model for YANG-Push Notifications
@@ -42,7 +42,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 7 June 2027.
+   This Internet-Draft will expire on 9 June 2027.
 
 Copyright Notice
 
@@ -53,7 +53,7 @@ Copyright Notice
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 1]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 1]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -99,24 +99,25 @@ Table of Contents
      8.1.  Huawei VRP  . . . . . . . . . . . . . . . . . . . . . . .  36
      8.2.  6WIND VSR . . . . . . . . . . . . . . . . . . . . . . . .  37
      8.3.  Cisco IOS XR  . . . . . . . . . . . . . . . . . . . . . .  37
+     8.4.  ArcOS . . . . . . . . . . . . . . . . . . . . . . . . . .  37
    9.  Security Considerations . . . . . . . . . . . . . . . . . . .  37
    10. IANA Considerations . . . . . . . . . . . . . . . . . . . . .  38
      10.1.  URI  . . . . . . . . . . . . . . . . . . . . . . . . . .  38
      10.2.  YANG module name . . . . . . . . . . . . . . . . . . . .  39
      10.3.  YANG SID-file  . . . . . . . . . . . . . . . . . . . . .  39
    11. Acknowledgements  . . . . . . . . . . . . . . . . . . . . . .  39
-   12. References  . . . . . . . . . . . . . . . . . . . . . . . . .  39
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 2]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 2]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
-     12.1.  Normative References . . . . . . . . . . . . . . . . . .  39
+   12. References  . . . . . . . . . . . . . . . . . . . . . . . . .  39
+     12.1.  Normative References . . . . . . . . . . . . . . . . . .  40
      12.2.  Informative References . . . . . . . . . . . . . . . . .  41
-   Appendix A.  .sid file  . . . . . . . . . . . . . . . . . . . . .  42
+   Appendix A.  .sid file  . . . . . . . . . . . . . . . . . . . . .  43
    Appendix B.  Example extending the Notification Envelope  . . . .  46
    Authors' Addresses  . . . . . . . . . . . . . . . . . . . . . . .  48
 
@@ -164,8 +165,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 3]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 3]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -221,7 +221,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 4]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 4]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -277,7 +277,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 5]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 5]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -333,7 +333,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 6]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 6]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -389,7 +389,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 7]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 7]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -445,7 +445,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 8]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 8]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -501,7 +501,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                  [Page 9]
+Huang-Feng, et al.         Expires 9 June 2027                  [Page 9]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -557,7 +557,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 10]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 10]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -613,7 +613,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 11]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 11]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -669,7 +669,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 12]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 12]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -725,7 +725,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 13]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 13]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -781,7 +781,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 14]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 14]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -837,7 +837,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 15]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 15]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -893,7 +893,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 16]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 16]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -949,7 +949,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 17]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 17]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1005,7 +1005,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 18]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 18]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1061,7 +1061,7 @@ Timeline
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 19]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 19]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1117,7 +1117,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 20]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 20]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1173,7 +1173,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 21]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 21]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1229,7 +1229,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 22]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 22]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1285,7 +1285,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 23]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 23]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1341,7 +1341,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 24]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 24]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1397,7 +1397,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 25]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 25]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1453,7 +1453,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 26]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 26]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1481,7 +1481,9 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
    The YANG module augments the module 'ietf-subscribed-notifications'
    [RFC8639], augments the module "ietf-notification-capabilities"
    [RFC9196] and uses 'ietf-yang-types' module [RFC9911] and 'ietf-yang-
-   structure-ext' module [RFC8791].
+   structure-ext' module [RFC8791].  It also imports the "ietf-yang-
+   semver" module of [I-D.ietf-netmod-yang-semver], to carry the version
+   of each module revision.
 
    <CODE BEGINS> file "ietf-yp-notification@2026-12-04.yang"
    module ietf-yp-notification {
@@ -1504,16 +1506,16 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
        reference
          "RFC 8639: Subscription to YANG Notifications";
      }
-     import ietf-system-capabilities {
-       prefix sysc;
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 27]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 27]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
+     import ietf-system-capabilities {
+       prefix sysc;
        reference
          "RFC 9196: YANG Modules Describing Capabilities for
           Systems and Datastore Update Notifications";
@@ -1560,15 +1562,16 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
         messages [RFC9254]. Refer to Section 3.1.2 of RFC XXXX for more
         details.
 
-        Copyright (c) 2026 IETF Trust and the persons identified as
-        authors of the code.  All rights reserved.
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 28]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 28]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
+
+        Copyright (c) 2026 IETF Trust and the persons identified as
+        authors of the code.  All rights reserved.
 
         Redistribution and use in source and binary forms, with or
         without modification, is permitted pursuant to, and subject to
@@ -1616,16 +1619,15 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
           Notifications";
      }
 
-     grouping notif-env-capabilities {
-       description
 
 
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 29]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 29]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
+     grouping notif-env-capabilities {
+       description
          "This grouping defines the capabilities for the
           notification-envelope, and the different supported metadata.";
        reference
@@ -1672,16 +1674,16 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
          mandatory true;
          description
            "The date and time the notification was generated by the
-            publisher.  This is not necessarily the time at which the
-            reported data was observed; see Section 3.3.1 of RFC XXXX.";
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 30]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 30]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
+            publisher.  This is not necessarily the time at which the
+            reported data was observed; see Section 3.3.1 of RFC XXXX.";
        }
        leaf hostname {
          if-feature "hostname-sequence-number";
@@ -1728,16 +1730,16 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
             'notification-envelope-changed', using the header
             configuration that was in effect before the change.
             Configured subscriptions are then re-evaluated and
-            restarted with the new header.";
-         reference
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 31]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 31]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
+            restarted with the new header.";
+         reference
            "Section 4 of RFC XXXX.";
        }
        container metadata {
@@ -1787,9 +1789,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 32]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 32]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -1808,7 +1808,9 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 7.2.2.  YANG 'ietf-yp-observation' Module
 
    The YANG module augments the module 'ietf-yang-push' [RFC8641] and
-   the module 'ietf-notification-capabilities' [RFC9196].
+   the module 'ietf-notification-capabilities' [RFC9196].It also imports
+   the "ietf-yang-semver" module of [I-D.ietf-netmod-yang-semver], to
+   carry the version of each module revision.
 
    <CODE BEGINS> file "ietf-yp-observation@2026-12-04.yang"
    module ietf-yp-observation {
@@ -1840,16 +1842,16 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
           Systems and Datastore Update Notifications";
      }
      import ietf-yang-semver {
-       prefix ysv;
-       reference
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 33]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 33]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
+       prefix ysv;
+       reference
          "I-D.ietf-netmod-yang-semver: YANG Semantic Versioning";
      }
 
@@ -1896,16 +1898,16 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
          "RFC XXXX: Extensible YANG Model for YANG-Push Notifications";
      }
 
-     grouping yang-push-observation {
-       description
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 34]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 34]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
+     grouping yang-push-observation {
+       description
          "This grouping adds the observation timestamp for the
           observed metrics.";
        reference
@@ -1953,15 +1955,14 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
        uses yang-push-observation;
      }
 
-     augment "/yp:push-change-update" {
 
 
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 35]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 35]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
+     augment "/yp:push-change-update" {
        description
          "This augmentation adds the observation timestamp of the
           event in the push-change-update notification.";
@@ -2012,8 +2013,7 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 
 
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 36]
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 36]
 
 Internet-Draft       YANG-Push Notification Envelope       December 2026
 
@@ -2036,6 +2036,15 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
    Publisher on UDP-based Transport for Configured Subscriptions
    [I-D.ietf-netconf-udp-notif] in their IOS XR platform.
 
+8.4.  ArcOS
+
+   Arrcus implemented Notification Envelope encoded in JSON and CBOR
+   with Names in keys as described in Section 3.1, Section 3.2 and in
+   push-update and push-change-update Notifications the timestamp and
+   point-in-time extension as described in Section 3.3 for a YANG-Push
+   Publisher on UDP-based Transport for Configured Subscriptions
+   [I-D.ietf-netconf-udp-notif] in their ArcOS platform.
+
 9.  Security Considerations
 
    This section is modeled after the template described in Section 3.7.1
@@ -2057,22 +2066,20 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
    writable/creatable/deletable (i.e., "config true", which is the
    default).  All writable data nodes are likely to be reasonably
    sensitive or vulnerable in some network environments.  Write
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 37]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
    operations (e.g., edit-config) and delete operations to these data
    nodes without proper protection or authentication can have a negative
    effect on network operations.  The following subtrees and data nodes
    have particular sensitivities/vulnerabilities:
 
    *  /sn:subscriptions/iypn:enable-notification-envelope
-
-
-
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 37]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
 
    Changing 'enable-notification-envelope' terminates all existing
    Dynamic and Configured Subscriptions on the Server (Section 4) and
@@ -2116,19 +2123,17 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
    XML: N/A; the requested URI is an XML namespace.
    Reference: RFC XXXX
 
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 38]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
    URI: urn:ietf:params:xml:ns:yang:ietf-yp-observation
    Registrant Contact: The IESG
    XML: N/A; the requested URI is an XML namespace.
    Reference: RFC XXXX
-
-
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 38]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
 
 10.2.  YANG module name
 
@@ -2173,23 +2178,31 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 12.  References
 
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 39]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
 12.1.  Normative References
 
    [I-D.ietf-netconf-distributed-notif]
               Zhou, T., Zheng, G., Voit, E., Graf, T., and P. Francois,
               "Subscription to Notifications in a Distributed
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 39]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
-
               Architecture", Work in Progress, Internet-Draft, draft-
               ietf-netconf-distributed-notif-26, 4 December 2026,
               <https://datatracker.ietf.org/doc/html/draft-ietf-netconf-
               distributed-notif-26>.
+
+   [I-D.ietf-netmod-yang-semver]
+              Clarke, J., Wilton, R., Rahman, R., Lengyel, B., Sterne,
+              J., and B. Claise, "YANG Semantic Versioning", Work in
+              Progress, Internet-Draft, draft-ietf-netmod-yang-semver-
+              29, 6 October 2026,
+              <https://datatracker.ietf.org/doc/html/draft-ietf-netmod-
+              yang-semver-29>.
 
    [RFC2119]  Bradner, S., "Key words for use in RFCs to Indicate
               Requirement Levels", BCP 14, RFC 2119,
@@ -2222,6 +2235,13 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
               RFC 7951, DOI 10.17487/RFC7951, August 2016,
               <https://www.rfc-editor.org/info/rfc7951>.
 
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 40]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
    [RFC8040]  Bierman, A., Bjorklund, M., and K. Watsen, "RESTCONF
               Protocol", RFC 8040, DOI 10.17487/RFC8040, January 2017,
               <https://www.rfc-editor.org/info/rfc8040>.
@@ -2234,13 +2254,6 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
               Access Control Model", STD 91, RFC 8341,
               DOI 10.17487/RFC8341, March 2018,
               <https://www.rfc-editor.org/info/rfc8341>.
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 40]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
 
    [RFC8639]  Voit, E., Clemm, A., Gonzalez Prieto, A., Nilsen-Nygaard,
               E., and A. Tripathy, "Subscription to YANG Notifications",
@@ -2278,6 +2291,13 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
 
 12.2.  Informative References
 
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 41]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
    [I-D.ietf-netconf-udp-notif]
               Feng, A. H., Francois, P., Zhou, T., Graf, T., and P.
               Lucente, "UDP-based Transport for Configured
@@ -2289,14 +2309,6 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
    [RFC4252]  Ylonen, T. and C. Lonvick, Ed., "The Secure Shell (SSH)
               Authentication Protocol", RFC 4252, DOI 10.17487/RFC4252,
               January 2006, <https://www.rfc-editor.org/info/rfc4252>.
-
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 41]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
 
    [RFC8259]  Bray, T., Ed., "The JavaScript Object Notation (JSON) Data
               Interchange Format", STD 90, RFC 8259,
@@ -2331,6 +2343,17 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
               Data Models", BCP 216, RFC 9907, DOI 10.17487/RFC9907,
               March 2026, <https://www.rfc-editor.org/info/rfc9907>.
 
+
+
+
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 42]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
 Appendix A.  .sid file
 
    This appendix is not normative.  For CBOR encoding using YANG-SIDs
@@ -2345,14 +2368,6 @@ Appendix A.  .sid file
 
    2.  Please change the 'sid-file-status' to 'published' once the .sid
    file is published.
-
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 42]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
 
    3.  Please remove the .sid file from the document and insert a link
    in TBD2 to the .sid file reference from IANA.
@@ -2387,6 +2402,14 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
          },
          {
            "module-name": "ietf-notification-capabilities",
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 43]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
            "module-revision": "2022-02-17"
          },
          {
@@ -2402,14 +2425,6 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
        ],
        "item": [
          {
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 43]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
-
            "status":"unstable",
            "namespace":"module",
            "identifier":"ietf-yp-notification",
@@ -2443,6 +2458,14 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
                subscription-capabilities/ietf-yp-notification:\
                notification-metadata",
            "sid":"2954"
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 44]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
          },
          {
            "status":"unstable",
@@ -2458,14 +2481,6 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
            "namespace":"data",
            "identifier":"/ietf-system-capabilities:system-capabilities/\
                ietf-notification-capabilities:\
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 44]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
-
                subscription-capabilities/ietf-yp-notification:\
                notification-metadata/metadata",
            "sid":"2956"
@@ -2499,6 +2514,14 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
          },
          {
            "status":"unstable",
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 45]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
            "namespace":"data",
            "identifier":"/ietf-yp-notification:envelope/hostname",
            "sid":"2961"
@@ -2514,14 +2537,6 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
            "status":"unstable",
            "namespace":"identity",
            "identifier":"notification-envelope-changed",
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 45]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
-
            "sid":"2963"
          }
        ]
@@ -2555,6 +2570,14 @@ Appendix B.  Example extending the Notification Envelope
      import ietf-system-capabilities {
        prefix sysc;
      }
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 46]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
      import ietf-notification-capabilities {
        prefix notc;
      }
@@ -2570,14 +2593,6 @@ Appendix B.  Example extending the Notification Envelope
 
      // Extending the notification envelope header with a new
      // 'foo' metadata
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 46]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
-
      sx:augment-structure "/iypn:envelope" {
        leaf foo {
          type string;
@@ -2611,6 +2626,14 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
           enabling or disabling a metadata.";
        leaf foo {
          type boolean;
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 47]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
          default "false";
          description
            "Configuration knob for enabling and disabling the 'foo'
@@ -2621,18 +2644,6 @@ Internet-Draft       YANG-Push Notification Envelope       December 2026
    <CODE ENDS>
 
    The extensions result in the following YANG tree:
-
-
-
-
-
-
-
-
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 47]
-
-Internet-Draft       YANG-Push Notification Envelope       December 2026
-
 
    module: example-foo-extension
 
@@ -2671,6 +2682,14 @@ Authors' Addresses
 
    Benoit Claise
    Everything OPS & Arrcus
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 48]
+
+Internet-Draft       YANG-Push Notification Envelope       December 2026
+
+
    Email: benoit@everything-ops.net
 
 
@@ -2685,4 +2704,41 @@ Authors' Addresses
 
 
 
-Huang-Feng, et al.         Expires 7 June 2027                 [Page 48]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Huang-Feng, et al.         Expires 9 June 2027                 [Page 49]
